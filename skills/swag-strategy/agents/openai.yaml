@@ -1,0 +1,4 @@
+interface:
+  display_name: "SWAG Strategy"
+  short_description: "Draft a one-page strategy and expose the guesses"
+  default_prompt: "Use $swag-strategy to turn my product context into a one-page strategy with explicit assumptions."
